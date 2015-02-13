@@ -20,9 +20,9 @@ Dron-sender is developed by me, as I am lazy :) and I didn't wanted to call list
  - Console - to show history of requests;
 - Plugins panel - to manage plugins list, switch between plugins, add/remove plugins
  - Plugin list(Accordion) - to switch between plugins;
-  - Name(textbox) - to enter plugin name;
-  - Future params(table) - to enter future params;
-  - Remove(button) - to remove selected plugin from list;
+   + Name(textbox) - to enter plugin name;
+   + Future params(table) - to enter future params;
+   + Remove(button) - to remove selected plugin from list;
  - New plugin panel
-  - Name(text box) - to enter name of the new plugin;
-  - Add(button) - to add new plugin to the list.
+   + Name(text box) - to enter name of the new plugin;
+   + Add(button) - to add new plugin to the list.

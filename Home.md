@@ -2,7 +2,7 @@
 
 Dron-sender is developed by me, as I am lazy :) and I didn't wanted to call list of plugins each time, when I need an empty, clear order for testing my project modifications. So lets start...
 
-### Dron-sender contains from the following controls:
+### Dron-sender contains with the following controls:
 - Sequence panel - sequence info
  - Sequence(text field) - to choose sequence from folder;
  - Send sequence(button) - to send sequence;

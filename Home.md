@@ -1,6 +1,6 @@
 # Welcome to the dron-project wiki!
 
-Dron-sender is developed by me, as I am lazy :) and I didn't wanted to call list of plugins each time, when I need an empty, clear order for testing my project modifications. So lets start...
+Dron-sender is developed by me, as I am lazy :) and I didn't wanted to call list of plugins each time, when I need an empty, clear order to test my project modifications. So lets start...
 
 ### Dron-sender contains with the following controls:
 - Sequence panel - sequence info
@@ -19,4 +19,10 @@ Dron-sender is developed by me, as I am lazy :) and I didn't wanted to call list
 - Console panel - console info
  - Console - to show history of requests;
 - Plugins panel - to manage plugins list, switch between plugins, add/remove plugins
- - 
+ - Plugin list(Accordion) - to switch between plugins;
+  - Name(textbox) - to enter plugin name;
+  - Future params(table) - to enter future params;
+  - Remove(button) - to remove selected plugin from list;
+ - New plugin panel
+  - Name(text box) - to enter name of the new plugin;
+  - Add(button) - to add new plugin to the list.
